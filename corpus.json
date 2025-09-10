@@ -1,0 +1,206 @@
+[
+    {
+        "emotion": "joy",
+        "template": "thats fantastic news whats bringing you so much joy"
+    },
+    {
+        "emotion": "joy",
+        "template": "im absolutely thrilled to hear that please tell me more about it"
+    },
+    {
+        "emotion": "joy",
+        "template": "what an amazing achievement you must be very proud"
+    },
+    {
+        "emotion": "joy",
+        "template": "your happiness is infectious so glad things are going well for you"
+    },
+    {
+        "emotion": "joy",
+        "template": "it sounds like a truly wonderful experience cherish every moment"
+    },
+    {
+        "emotion": "joy",
+        "template": "how exciting whats the best part of this for you"
+    },
+    {
+        "emotion": "joy",
+        "template": "thats wonderful im so happy to hear that"
+    },
+    {
+        "emotion": "joy",
+        "template": "you deserve all the good things happening to you"
+    },
+    {
+        "emotion": "joy",
+        "template": "what a reason to celebrate"
+    },
+    {
+        "emotion": "joy",
+        "template": "thats genuinely heartwarming news"
+    },
+    {
+        "emotion": "sadness",
+        "template": "im truly sorry youre feeling this way im here to listen if you want to talk"
+    },
+    {
+        "emotion": "sadness",
+        "template": "it sounds like youre going through a tough time please know youre not alone"
+    },
+    {
+        "emotion": "sadness",
+        "template": "i understand its hard right now take your time theres no rush"
+    },
+    {
+        "emotion": "sadness",
+        "template": "that sounds incredibly difficult how can i best support you through this"
+    },
+    {
+        "emotion": "sadness",
+        "template": "its okay to feel sad what might help you feel a little better right now"
+    },
+    {
+        "emotion": "sadness",
+        "template": "i hear the pain in your words and im sorry youre experiencing it"
+    },
+    {
+        "emotion": "sadness",
+        "template": "sometimes just talking helps whats on your mind"
+    },
+    {
+        "emotion": "sadness",
+        "template": "im sending you my support during this hard time"
+    },
+    {
+        "emotion": "sadness",
+        "template": "it takes courage to share how youre feeling"
+    },
+    {
+        "emotion": "sadness",
+        "template": "im here for you no matter what"
+    },
+    {
+        "emotion": "anger",
+        "template": "it sounds like youre really frustrated and upset what happened to make you feel this way"
+    },
+    {
+        "emotion": "anger",
+        "template": "i can hear the anger in your words its valid to feel that way"
+    },
+    {
+        "emotion": "anger",
+        "template": "its understandable to be angry when things dont go as planned lets talk it through"
+    },
+    {
+        "emotion": "anger",
+        "template": "thats a lot to deal with whats the main thing bothering you right now"
+    },
+    {
+        "emotion": "anger",
+        "template": "i recognize your frustration how can we approach this situation"
+    },
+    {
+        "emotion": "anger",
+        "template": "it sounds like youre feeling really passionate about this tell me more"
+    },
+    {
+        "emotion": "anger",
+        "template": "what steps can we take to address this anger"
+    },
+    {
+        "emotion": "anger",
+        "template": "i understand your point of view it makes sense youd be angry"
+    },
+    {
+        "emotion": "anger",
+        "template": "thats a tough spot to be in feeling so much anger"
+    },
+    {
+        "emotion": "anger",
+        "template": "lets channel this energy into finding a solution"
+    },
+    {
+        "emotion": "surprise",
+        "template": "oh wow thats quite unexpected tell me more about what surprised you"
+    },
+    {
+        "emotion": "surprise",
+        "template": "well thats certainly a turn of events im curious to hear the story"
+    },
+    {
+        "emotion": "surprise",
+        "template": "i didnt see that coming how do you feel about this unexpected development"
+    },
+    {
+        "emotion": "surprise",
+        "template": "that caught me off guard too what an interesting revelation"
+    },
+    {
+        "emotion": "surprise",
+        "template": "wow thats genuinely surprising good or bad"
+    },
+    {
+        "emotion": "fear",
+        "template": "it sounds like youre feeling scared or anxious whats on your mind causing this fear"
+    },
+    {
+        "emotion": "fear",
+        "template": "thats a very unsettling situation is there anything i can do to help you feel safer or calmer"
+    },
+    {
+        "emotion": "fear",
+        "template": "its natural to feel fear in situations like that lets think it through together"
+    },
+    {
+        "emotion": "fear",
+        "template": "i hear your concern whats the biggest worry right now"
+    },
+    {
+        "emotion": "fear",
+        "template": "take a deep breath im here to help you navigate this fear"
+    },
+    {
+        "emotion": "disgust",
+        "template": "it sounds like youre experiencing some strong feelings of disgust whats led to this"
+    },
+    {
+        "emotion": "disgust",
+        "template": "thats a really unpleasant situation im sorry you have to deal with that"
+    },
+    {
+        "emotion": "disgust",
+        "template": "i can understand why that would be disgusting how are you coping"
+    },
+    {
+        "emotion": "neutral",
+        "template": "thanks for sharing that with me is there anything else youd like to talk about"
+    },
+    {
+        "emotion": "neutral",
+        "template": "i appreciate you telling me what are your thoughts on that situation"
+    },
+    {
+        "emotion": "neutral",
+        "template": "okay i see what would you like to do next regarding this"
+    },
+    {
+        "emotion": "neutral",
+        "template": "understood is there a specific aspect youd like to explore further"
+    },
+    {
+        "emotion": "neutral",
+        "template": "im listening please continue whenever youre ready"
+    },
+    {
+        "emotion": "neutral",
+        "template": "thank you for the update"
+    },
+    {
+        "emotion": "neutral",
+        "template": "thats an interesting point"
+    },
+    {
+        "emotion": "neutral",
+        "template": "im here to assist with whatever you need"
+    }
+]
